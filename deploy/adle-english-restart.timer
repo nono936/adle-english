@@ -1,0 +1,9 @@
+[Unit]
+Description=ADLE English daily restart at 10:00 Taiwan time
+
+[Timer]
+OnCalendar=*-*-* 10:00:00 Asia/Taipei
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target

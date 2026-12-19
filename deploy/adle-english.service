@@ -1,0 +1,19 @@
+[Unit]
+Description=ADLE Utility Bot English Edition
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=adlebot
+Group=adlebot
+WorkingDirectory=/opt/adle-english
+EnvironmentFile=/etc/adle-english.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/adle-english/venv/bin/python -m utility_bot
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

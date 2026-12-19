@@ -1,0 +1,16 @@
+[Unit]
+Description=Restart ADLE English and notify Discord
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=adlebot
+Group=adlebot
+WorkingDirectory=/opt/adle-english
+EnvironmentFile=/etc/adle-english.env
+ExecStartPre=+/bin/sh /opt/adle-english/deploy/wait-for-bot.sh
+ExecStart=/opt/adle-english/venv/bin/python /opt/adle-english/deploy/send-restart-notice.py scheduled
+TimeoutStartSec=5min
+NoNewPrivileges=true
+PrivateTmp=true
