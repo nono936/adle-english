@@ -30,3 +30,19 @@ systemctl list-timers adle-english-restart.timer
 ```
 
 The timer restarts the English bot daily at 10:00 a.m. Taiwan time. After Discord login succeeds, the bot sends a restart notice to each existing `#adle-updates` channel it can write to.
+
+
+
+## License
+
+Copyright © 2026 nono936.
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+You are free to use, modify, and redistribute this software, including for commercial purposes, provided that you comply with the terms of the GPL-3.0 license.
+
+Modified versions that are distributed must also comply with the GPL-3.0 license, including its corresponding source code requirements.
+
+See the [LICENSE](LICENSE) file for full details.
+
+Commercial customization, installation, deployment, and technical support services may be provided separately for a fee.
